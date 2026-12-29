@@ -43,54 +43,45 @@
     }
 
     .nav-scrolled {
-      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.02), 0 10px 40px -20px rgba(79, 70, 229, 0.4);
-      border-color: rgba(226, 232, 240, 0.9);
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05);
+      border-color: rgba(226, 232, 240, 1);
       background: rgba(255, 255, 255, 0.98);
     }
 
     .btn-primary {
       background: #4f46e5;
-      box-shadow: 0 1px 1px rgba(15, 23, 42, 0.01), 0 10px 30px -16px rgba(79, 70, 229, 0.9);
-      transition: background 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+      transition: background 0.15s ease;
     }
 
     .btn-primary:hover {
       background: #4338ca;
-      box-shadow: 0 12px 34px -16px rgba(67, 56, 202, 0.9);
-    }
-
-    .btn-primary:active {
-      transform: translateY(1px);
     }
 
     .feature-item {
       border: 1px solid transparent;
-      border-radius: 0.9rem;
-      transition: border-color 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+      border-radius: 0.75rem;
+      transition: border-color 0.15s ease, background 0.15s ease;
     }
 
     .feature-item[open] {
-      background: linear-gradient(180deg, rgba(248, 250, 252, 0.9) 0%, rgba(255, 255, 255, 0.9) 100%);
-      border-color: rgba(226, 232, 240, 0.9);
-      box-shadow: 0 30px 60px -40px rgba(15, 23, 42, 0.8);
+      background: #f8fafc;
+      border-color: #e2e8f0;
     }
 
     .feature-summary {
-      border-radius: 0.9rem;
+      border-radius: 0.75rem;
     }
 
     .feature-item:not([open]) .feature-summary:hover {
-      background: rgba(248, 250, 252, 0.8);
+      background: #f8fafc;
     }
 
     .step-card {
-      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+      transition: border-color 0.15s ease;
     }
 
     .step-card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 30px 60px -40px rgba(79, 70, 229, 0.4);
-      border-color: rgba(165, 180, 252, 0.8);
+      border-color: #cbd5e1;
     }
 
     .step-line {
@@ -103,9 +94,9 @@
         position: absolute;
         top: 50%;
         right: -1rem;
-        width: 2rem;
+        width: 1rem;
         height: 1px;
-        background: linear-gradient(90deg, rgba(148, 163, 184, 0.6) 0%, rgba(148, 163, 184, 0) 100%);
+        background: #e2e8f0;
         transform: translateY(-50%);
       }
 
@@ -121,57 +112,40 @@
     .timeline-line::before {
       content: '';
       position: absolute;
-      left: 11px;
-      top: 0;
-      bottom: 0;
+      left: 7px;
+      top: 0.25rem;
+      bottom: 0.25rem;
       width: 1px;
-      background: linear-gradient(180deg, rgba(165, 180, 252, 0.8) 0%, rgba(226, 232, 240, 0.9) 100%);
+      background: #cbd5e1;
     }
 
     .timeline-dot {
       position: relative;
       z-index: 1;
-      box-shadow: 0 0 0 6px rgba(255, 255, 255, 1);
+      box-shadow: 0 0 0 4px #f8fafc;
     }
 
-    .info-card {
-      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
-    }
-
-    .info-card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 30px 60px -40px rgba(15, 23, 42, 0.9);
-      border-color: rgba(203, 213, 225, 0.9);
-    }
-
+    .info-card,
     .price-card {
-      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+      transition: border-color 0.15s ease;
     }
 
+    .info-card:hover,
     .price-card:hover {
-      transform: translateY(-6px);
-      box-shadow: 0 40px 80px -50px rgba(79, 70, 229, 0.35);
-      border-color: rgba(165, 180, 252, 0.9);
+      border-color: #cbd5e1;
     }
 
     .contact-card {
-      transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+      transition: background 0.15s ease, border-color 0.15s ease;
     }
 
     .contact-card:hover {
-      transform: translateY(-3px);
-      background: rgba(30, 41, 59, 0.9);
-      border-color: rgba(99, 102, 241, 0.6);
+      background: rgba(30, 41, 59, 0.8);
+      border-color: rgba(148, 163, 184, 0.4);
     }
 
     .to-top {
-      transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
-      backdrop-filter: blur(8px);
-    }
-
-    .to-top:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 20px 40px -20px rgba(99, 102, 241, 0.9);
+      transition: opacity 0.2s ease, visibility 0.2s ease, background 0.15s ease;
     }
 
     .step-num {
@@ -337,10 +311,9 @@
 
         <div class="grid lg:grid-cols-2 gap-8">
           <!-- CMS Features -->
-          <div
-            class="rounded-2xl border border-slate-200/80 bg-white/80 p-6 sm:p-8 shadow-[0_40px_80px_-60px_rgba(79,70,229,0.5)]">
+          <div class="rounded-xl border border-slate-200 bg-white p-6 sm:p-8">
             <div class="flex items-center gap-3 mb-6">
-              <div class="w-10 h-10 rounded-xl bg-indigo-50 flex items-center justify-center">
+              <div class="w-10 h-10 rounded-lg bg-indigo-50 flex items-center justify-center">
                 <i class="fas fa-globe text-indigo-600"></i>
               </div>
               <div>
@@ -420,10 +393,9 @@
             </div>
           </div>
           <!-- SPMB Features -->
-          <div
-            class="rounded-2xl border border-slate-200/80 bg-white/80 p-6 sm:p-8 shadow-[0_40px_80px_-60px_rgba(16,185,129,0.4)]">
+          <div class="rounded-xl border border-slate-200 bg-white p-6 sm:p-8">
             <div class="flex items-center gap-3 mb-6">
-              <div class="w-10 h-10 rounded-xl bg-emerald-50 flex items-center justify-center">
+              <div class="w-10 h-10 rounded-lg bg-emerald-50 flex items-center justify-center">
                 <i class="fas fa-graduation-cap text-emerald-600"></i>
               </div>
               <div>
@@ -491,7 +463,7 @@
     </section>
 
     <!-- ALUR -->
-    <section class="py-20 bg-gradient-to-b from-slate-50 to-white">
+    <section class="py-20 bg-slate-50">
       <div class="max-w-6xl mx-auto px-4 sm:px-6">
         <div class="max-w-2xl mb-12">
           <p class="text-sm font-medium text-slate-500 mb-3">Alur Pendaftaran</p>
@@ -503,70 +475,70 @@
         <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 sm:gap-4" style="counter-reset: step;">
           <div class="step-card step-line relative bg-white rounded-xl border border-slate-200 p-5 text-center">
             <div
-              class="w-9 h-9 rounded-full bg-gradient-to-br from-indigo-600 to-violet-600 text-white text-sm font-bold flex items-center justify-center mx-auto mb-3 shadow-lg shadow-indigo-500/20 step-num leading-none">
+              class="w-9 h-9 rounded-full bg-indigo-600 text-white text-sm font-bold flex items-center justify-center mx-auto mb-3 step-num leading-none">
             </div>
             <p class="text-sm font-semibold text-slate-900">Identitas</p>
             <p class="text-xs text-slate-500 mt-1">Nama, TTL, JK</p>
           </div>
           <div class="step-card step-line relative bg-white rounded-xl border border-slate-200 p-5 text-center">
             <div
-              class="w-9 h-9 rounded-full bg-gradient-to-br from-indigo-600 to-violet-600 text-white text-sm font-bold flex items-center justify-center mx-auto mb-3 shadow-lg shadow-indigo-500/20 step-num leading-none">
+              class="w-9 h-9 rounded-full bg-indigo-600 text-white text-sm font-bold flex items-center justify-center mx-auto mb-3 step-num leading-none">
             </div>
             <p class="text-sm font-semibold text-slate-900">Alamat</p>
             <p class="text-xs text-slate-500 mt-1">Kelurahan hingga provinsi</p>
           </div>
           <div class="step-card step-line relative bg-white rounded-xl border border-slate-200 p-5 text-center">
             <div
-              class="w-9 h-9 rounded-full bg-gradient-to-br from-indigo-600 to-violet-600 text-white text-sm font-bold flex items-center justify-center mx-auto mb-3 shadow-lg shadow-indigo-500/20 step-num leading-none">
+              class="w-9 h-9 rounded-full bg-indigo-600 text-white text-sm font-bold flex items-center justify-center mx-auto mb-3 step-num leading-none">
             </div>
             <p class="text-sm font-semibold text-slate-900">Kontak</p>
             <p class="text-xs text-slate-500 mt-1">Telp, email, darurat</p>
           </div>
           <div class="step-card step-line relative bg-white rounded-xl border border-slate-200 p-5 text-center">
             <div
-              class="w-9 h-9 rounded-full bg-gradient-to-br from-indigo-600 to-violet-600 text-white text-sm font-bold flex items-center justify-center mx-auto mb-3 shadow-lg shadow-indigo-500/20 step-num leading-none">
+              class="w-9 h-9 rounded-full bg-indigo-600 text-white text-sm font-bold flex items-center justify-center mx-auto mb-3 step-num leading-none">
             </div>
             <p class="text-sm font-semibold text-slate-900">Orang Tua</p>
             <p class="text-xs text-slate-500 mt-1">Ayah &amp; Ibu</p>
           </div>
           <div class="step-card relative bg-white rounded-xl border border-slate-200 p-5 text-center sm:col-span-1">
             <div
-              class="w-9 h-9 rounded-full bg-gradient-to-br from-indigo-600 to-violet-600 text-white text-sm font-bold flex items-center justify-center mx-auto mb-3 shadow-lg shadow-indigo-500/20 step-num leading-none">
+              class="w-9 h-9 rounded-full bg-indigo-600 text-white text-sm font-bold flex items-center justify-center mx-auto mb-3 step-num leading-none">
             </div>
             <p class="text-sm font-semibold text-slate-900">Wali</p>
             <p class="text-xs text-slate-500 mt-1">Jika berbeda</p>
           </div>
           <div class="step-card step-line relative bg-white rounded-xl border border-slate-200 p-5 text-center">
             <div
-              class="w-9 h-9 rounded-full bg-gradient-to-br from-indigo-600 to-violet-600 text-white text-sm font-bold flex items-center justify-center mx-auto mb-3 shadow-lg shadow-indigo-500/20 step-num leading-none">
+              class="w-9 h-9 rounded-full bg-indigo-600 text-white text-sm font-bold flex items-center justify-center mx-auto mb-3 step-num leading-none">
             </div>
             <p class="text-sm font-semibold text-slate-900">Asal Sekolah</p>
             <p class="text-xs text-slate-500 mt-1">NISN, nama, alamat</p>
           </div>
           <div class="step-card step-line relative bg-white rounded-xl border border-slate-200 p-5 text-center">
             <div
-              class="w-9 h-9 rounded-full bg-gradient-to-br from-indigo-600 to-violet-600 text-white text-sm font-bold flex items-center justify-center mx-auto mb-3 shadow-lg shadow-indigo-500/20 step-num leading-none">
+              class="w-9 h-9 rounded-full bg-indigo-600 text-white text-sm font-bold flex items-center justify-center mx-auto mb-3 step-num leading-none">
             </div>
             <p class="text-sm font-semibold text-slate-900">Program</p>
             <p class="text-xs text-slate-500 mt-1">Pilih jurusan</p>
           </div>
           <div class="step-card step-line relative bg-white rounded-xl border border-slate-200 p-5 text-center">
             <div
-              class="w-9 h-9 rounded-full bg-gradient-to-br from-indigo-600 to-violet-600 text-white text-sm font-bold flex items-center justify-center mx-auto mb-3 shadow-lg shadow-indigo-500/20 step-num leading-none">
+              class="w-9 h-9 rounded-full bg-indigo-600 text-white text-sm font-bold flex items-center justify-center mx-auto mb-3 step-num leading-none">
             </div>
             <p class="text-sm font-semibold text-slate-900">Nilai Rapor</p>
             <p class="text-xs text-slate-500 mt-1">Input per mapel</p>
           </div>
           <div class="step-card step-line relative bg-white rounded-xl border border-slate-200 p-5 text-center">
             <div
-              class="w-9 h-9 rounded-full bg-gradient-to-br from-indigo-600 to-violet-600 text-white text-sm font-bold flex items-center justify-center mx-auto mb-3 shadow-lg shadow-indigo-500/20 step-num leading-none">
+              class="w-9 h-9 rounded-full bg-indigo-600 text-white text-sm font-bold flex items-center justify-center mx-auto mb-3 step-num leading-none">
             </div>
             <p class="text-sm font-semibold text-slate-900">Dokumen</p>
             <p class="text-xs text-slate-500 mt-1">Foto, ijazah, KK</p>
           </div>
           <div class="step-card relative bg-white rounded-xl border border-emerald-200 p-5 text-center">
             <div
-              class="w-9 h-9 rounded-full bg-gradient-to-br from-emerald-500 to-teal-500 text-white text-sm font-bold flex items-center justify-center mx-auto mb-3 shadow-lg shadow-emerald-500/25 step-num leading-none">
+              class="w-9 h-9 rounded-full bg-emerald-600 text-white text-sm font-bold flex items-center justify-center mx-auto mb-3 step-num leading-none">
             </div>
             <p class="text-sm font-semibold text-slate-900">Selesai</p>
             <p class="text-xs text-slate-500 mt-1">Cetak PDF formulir</p>
@@ -586,9 +558,9 @@
           </p>
         </div>
         <div class="grid md:grid-cols-3 gap-6">
-          <article class="info-card border border-slate-200/80 rounded-2xl p-7 bg-white">
-            <div class="w-11 h-11 rounded-xl bg-indigo-50 flex items-center justify-center mb-5">
-              <i class="fas fa-server text-indigo-600"></i>
+          <article class="info-card border border-slate-200 rounded-xl p-7 bg-white">
+            <div class="w-10 h-10 rounded-lg bg-slate-100 flex items-center justify-center mb-5">
+              <i class="fas fa-server text-slate-700"></i>
             </div>
             <h3 class="font-bold text-slate-900 text-lg mb-2">Data di server Anda</h3>
             <p class="text-sm text-slate-600 leading-relaxed">
@@ -596,18 +568,18 @@
               sendiri.
             </p>
           </article>
-          <article class="info-card border border-slate-200/80 rounded-2xl p-7 bg-white">
-            <div class="w-11 h-11 rounded-xl bg-violet-50 flex items-center justify-center mb-5">
-              <i class="fas fa-rocket text-violet-600"></i>
+          <article class="info-card border border-slate-200 rounded-xl p-7 bg-white">
+            <div class="w-10 h-10 rounded-lg bg-slate-100 flex items-center justify-center mb-5">
+              <i class="fas fa-rocket text-slate-700"></i>
             </div>
             <h3 class="font-bold text-slate-900 text-lg mb-2">Mudah dipasang</h3>
             <p class="text-sm text-slate-600 leading-relaxed">
               Cukup upload ke hosting biasa. Tidak butuh Node.js, Docker, atau konfigurasi server rumit.
             </p>
           </article>
-          <article class="info-card border border-slate-200/80 rounded-2xl p-7 bg-white">
-            <div class="w-11 h-11 rounded-xl bg-emerald-50 flex items-center justify-center mb-5">
-              <i class="fas fa-users text-emerald-600"></i>
+          <article class="info-card border border-slate-200 rounded-xl p-7 bg-white">
+            <div class="w-10 h-10 rounded-lg bg-slate-100 flex items-center justify-center mb-5">
+              <i class="fas fa-users text-slate-700"></i>
             </div>
             <h3 class="font-bold text-slate-900 text-lg mb-2">Komunitas aktif</h3>
             <p class="text-sm text-slate-600 leading-relaxed">
@@ -619,7 +591,7 @@
     </section>
 
     <!-- KEPERCAYAAN -->
-    <section id="kepercayaan" class="py-20 bg-gradient-to-b from-slate-50 to-white">
+    <section id="kepercayaan" class="py-20 bg-slate-50">
       <div class="max-w-6xl mx-auto px-4 sm:px-6">
         <div class="max-w-2xl mb-12">
           <p class="text-sm font-medium text-slate-500 mb-3">Tentang</p>
@@ -631,16 +603,16 @@
         </div>
 
         <div class="grid md:grid-cols-3 gap-6 mb-12">
-          <div class="bg-white rounded-2xl border border-slate-200/80 p-8 text-center">
-            <div class="text-5xl font-extrabold tracking-tight text-indigo-600 mb-2">2013</div>
+          <div class="bg-white rounded-xl border border-slate-200 p-8 text-center">
+            <div class="text-4xl sm:text-5xl font-extrabold tracking-tight text-slate-900 mb-2">2013</div>
             <p class="text-sm text-slate-600">Tahun pertama dirilis</p>
           </div>
-          <div class="bg-white rounded-2xl border border-slate-200/80 p-8 text-center">
-            <div class="text-5xl font-extrabold tracking-tight text-indigo-600 mb-2">1.842</div>
+          <div class="bg-white rounded-xl border border-slate-200 p-8 text-center">
+            <div class="text-4xl sm:text-5xl font-extrabold tracking-tight text-slate-900 mb-2">1.842</div>
             <p class="text-sm text-slate-600">Sekolah menggunakan CMS Sekolahku</p>
           </div>
-          <div class="bg-white rounded-2xl border border-slate-200/80 p-8 text-center">
-            <div class="text-5xl font-extrabold tracking-tight text-indigo-600 mb-2">15+</div>
+          <div class="bg-white rounded-xl border border-slate-200 p-8 text-center">
+            <div class="text-4xl sm:text-5xl font-extrabold tracking-tight text-slate-900 mb-2">15+</div>
             <p class="text-sm text-slate-600">Tahun pengalaman sebagai developer</p>
           </div>
         </div>
@@ -648,66 +620,41 @@
         <div class="grid lg:grid-cols-[1.1fr_0.9fr] gap-10 items-start">
           <div>
             <h3 class="font-bold text-slate-900 text-xl mb-6">Sejarah singkat</h3>
-            <div class="timeline-line space-y-8 pl-10">
+            <div class="timeline-line space-y-8 pl-8">
               <div class="relative">
-                <div
-                  class="timeline-dot absolute -left-10 top-1 w-6 h-6 rounded-full bg-gradient-to-br from-indigo-600 to-violet-600">
-                </div>
-                <div class="text-xs font-semibold text-indigo-600 uppercase tracking-[0.3em] mb-2">2013</div>
+                <div class="timeline-dot absolute -left-8 top-1.5 w-4 h-4 rounded-full bg-indigo-600"></div>
+                <div class="text-xs font-semibold text-indigo-600 mb-1">2013</div>
                 <p class="text-base text-slate-900 font-semibold mb-1">CMS Sekolahku v1 dirilis</p>
                 <p class="text-sm text-slate-600 leading-relaxed">Versi pertama berbasis CodeIgniter 3, fokus website
                   profil sekolah.</p>
               </div>
               <div class="relative">
-                <div
-                  class="timeline-dot absolute -left-10 top-1 w-6 h-6 rounded-full bg-gradient-to-br from-indigo-600 to-violet-600">
-                </div>
-                <div class="text-xs font-semibold text-indigo-600 uppercase tracking-[0.3em] mb-2">2018</div>
+                <div class="timeline-dot absolute -left-8 top-1.5 w-4 h-4 rounded-full bg-indigo-600"></div>
+                <div class="text-xs font-semibold text-indigo-600 mb-1">2018</div>
                 <p class="text-base text-slate-900 font-semibold mb-1">Modul SPMB terintegrasi</p>
                 <p class="text-sm text-slate-600 leading-relaxed">Fitur pendaftaran online ditambahkan ke dalam CMS.</p>
               </div>
               <div class="relative">
-                <div
-                  class="timeline-dot absolute -left-10 top-1 w-6 h-6 rounded-full bg-gradient-to-br from-indigo-600 to-violet-600">
-                </div>
-                <div class="text-xs font-semibold text-indigo-600 uppercase tracking-[0.3em] mb-2">2026</div>
-                <p class="text-base text-slate-900 font-semibold mb-1">Rewrite total ke CodeIgniter 4</p>
-                <p class="text-sm text-slate-600 leading-relaxed">Arsitektur modern, PHP 8.5+, fondasi CMS v3 &amp; SPMB
-                  terpisah.</p>
-              </div>
-              <div class="relative">
-                <div
-                  class="timeline-dot absolute -left-10 top-1 w-6 h-6 rounded-full bg-gradient-to-br from-emerald-500 to-teal-500">
-                </div>
-                <div class="text-xs font-semibold text-emerald-600 uppercase tracking-[0.3em] mb-2">2026</div>
-                <p class="text-base text-slate-900 font-semibold mb-1">SPMB jadi produk mandiri</p>
-                <p class="text-sm text-slate-600 leading-relaxed">Pemisahan kode agar CMS &amp; SPMB masing-masing fokus
-                  dan scalable.</p>
-              </div>
-              <div class="relative">
-                <div
-                  class="timeline-dot absolute -left-10 top-1 w-6 h-6 rounded-full bg-gradient-to-br from-emerald-500 to-teal-500">
-                </div>
-                <div class="text-xs font-semibold text-emerald-600 uppercase tracking-[0.3em] mb-2">2026</div>
+                <div class="timeline-dot absolute -left-8 top-1.5 w-4 h-4 rounded-full bg-emerald-600"></div>
+                <div class="text-xs font-semibold text-emerald-600 mb-1">2026</div>
                 <p class="text-base text-slate-900 font-semibold mb-1">Ekosistem Sekolahku v3.2 + SPMB v1</p>
-                <p class="text-sm text-slate-600 leading-relaxed">Rilis stabil, dokumentasi lengkap, demo publik,
-                  komunitas aktif.</p>
+                <p class="text-sm text-slate-600 leading-relaxed">Rewrite total ke CodeIgniter 4 (PHP 8.5+), pemisahan
+                  SPMB menjadi produk mandiri agar fokus dan mudah dikembangkan, rilis stabil lengkap dengan demo publik.</p>
               </div>
             </div>
           </div>
-          <div
-            class="rounded-2xl border border-slate-200/80 bg-white p-8 shadow-[0_40px_80px_-60px_rgba(15,23,42,0.9)]">
+          <div class="rounded-xl border border-slate-200 bg-white p-8">
             <h3 class="font-bold text-slate-900 text-xl mb-3">Teknologi</h3>
             <p class="text-sm text-slate-600 leading-relaxed mb-6">Dibangun dengan stack yang stabil, aman, dan mudah
               di-hosting di kebanyakan shared hosting.</p>
             <div class="flex flex-wrap gap-2">
-              <span class="text-xs font-medium bg-slate-100 text-slate-600 px-3 py-1.5 rounded-full">PHP 8.5+</span>
-              <span class="text-xs font-medium bg-slate-100 text-slate-600 px-3 py-1.5 rounded-full">CodeIgniter
+              <span class="text-xs font-medium bg-slate-100 text-slate-700 px-3 py-1.5 rounded-md">PHP 8.5+</span>
+              <span class="text-xs font-medium bg-slate-100 text-slate-700 px-3 py-1.5 rounded-md">CodeIgniter
                 4</span>
-              <span class="text-xs font-medium bg-slate-100 text-slate-600 px-3 py-1.5 rounded-full">MySQL 8.0+</span>
-              <span class="text-xs font-medium bg-slate-100 text-slate-600 px-3 py-1.5 rounded-full">Vanilla JS</span>
-              <span class="text-xs font-medium bg-slate-100 text-slate-600 px-3 py-1.5 rounded-full">CoreUI</span>
-              <span class="text-xs font-medium bg-slate-100 text-slate-600 px-3 py-1.5 rounded-full">MIT License</span>
+              <span class="text-xs font-medium bg-slate-100 text-slate-700 px-3 py-1.5 rounded-md">MySQL 8.0+</span>
+              <span class="text-xs font-medium bg-slate-100 text-slate-700 px-3 py-1.5 rounded-md">Vanilla JS</span>
+              <span class="text-xs font-medium bg-slate-100 text-slate-700 px-3 py-1.5 rounded-md">CoreUI</span>
+              <span class="text-xs font-medium bg-slate-100 text-slate-700 px-3 py-1.5 rounded-md">MIT License</span>
             </div>
           </div>
         </div>
@@ -725,68 +672,60 @@
           </p>
         </div>
         <div class="grid lg:grid-cols-2 gap-6">
-          <article
-            class="price-card relative overflow-hidden border border-slate-200/80 rounded-2xl p-8 sm:p-9 bg-white">
-            <div class="absolute -top-20 right-[-15%] w-56 h-56 rounded-full bg-indigo-500/10 blur-3xl"></div>
-            <div class="relative">
-              <div class="flex items-center justify-between mb-4">
-                <div>
-                  <h3 class="font-bold text-slate-900 text-lg">CMS Sekolahku</h3>
-                  <p class="text-sm text-slate-500">v3.2.0</p>
-                </div>
-                <span
-                  class="inline-flex items-center rounded-full border border-indigo-200 bg-indigo-50 px-3 py-1 text-xs font-medium text-indigo-600">MIT
-                  License</span>
+          <article class="price-card border border-slate-200 rounded-xl p-8 bg-white">
+            <div class="flex items-center justify-between mb-4">
+              <div>
+                <h3 class="font-bold text-slate-900 text-lg">CMS Sekolahku</h3>
+                <p class="text-sm text-slate-500">v3.2.0</p>
               </div>
-              <div class="flex items-baseline gap-2 mb-4">
-                <div class="text-4xl sm:text-5xl font-extrabold text-slate-900">Rp 0</div>
-                <span class="text-sm text-slate-500">/ selamanya</span>
-              </div>
-              <p class="text-sm text-slate-600 leading-relaxed mb-8">
-                Kode sumber lengkap CMS Sekolahku di bawah lisensi MIT. Tanpa biaya lisensi, dijalankan di server
-                sekolah sendiri, dan bebas dimodifikasi.
-              </p>
-              <div class="flex flex-wrap items-center gap-4">
-                <a href="https://drive.google.com/drive/folders/1pL2tXABhzJ4Y8hvWGZ6fwIonap2SfeM2" target="_blank"
-                  rel="noopener"
-                  class="inline-flex items-center justify-center gap-2 rounded-lg bg-gradient-to-r from-indigo-600 to-violet-600 px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-indigo-500/15 transition hover:brightness-105">Download Gratis</a>
-                <a href="#fitur"
-                  class="inline-flex items-center gap-1.5 text-sm font-medium text-slate-600 hover:text-indigo-600 transition">
-                  Lihat semua fitur <i class="fas fa-arrow-right text-xs"></i>
-                </a>
-              </div>
+              <span
+                class="inline-flex items-center rounded-md border border-slate-200 bg-slate-50 px-2.5 py-1 text-xs font-medium text-slate-600">MIT
+                License</span>
+            </div>
+            <div class="flex items-baseline gap-2 mb-4">
+              <div class="text-4xl font-extrabold text-slate-900">Rp 0</div>
+              <span class="text-sm text-slate-500">/ selamanya</span>
+            </div>
+            <p class="text-sm text-slate-600 leading-relaxed mb-8">
+              Kode sumber lengkap CMS Sekolahku di bawah lisensi MIT. Tanpa biaya lisensi, dijalankan di server
+              sekolah sendiri, dan bebas dimodifikasi.
+            </p>
+            <div class="flex flex-wrap items-center gap-4">
+              <a href="https://drive.google.com/drive/folders/1pL2tXABhzJ4Y8hvWGZ6fwIonap2SfeM2" target="_blank"
+                rel="noopener"
+                class="inline-flex items-center justify-center gap-2 rounded-lg bg-indigo-600 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-indigo-700">Download Gratis</a>
+              <a href="#fitur"
+                class="inline-flex items-center gap-1.5 text-sm font-medium text-slate-600 hover:text-indigo-600 transition">
+                Lihat semua fitur <i class="fas fa-arrow-right text-xs"></i>
+              </a>
             </div>
           </article>
-          <article
-            class="price-card relative overflow-hidden border border-slate-200/80 rounded-2xl p-8 sm:p-9 bg-white">
-            <div class="absolute -top-20 right-[-15%] w-56 h-56 rounded-full bg-emerald-500/10 blur-3xl"></div>
-            <div class="relative">
-              <div class="flex items-center justify-between mb-4">
-                <div>
-                  <h3 class="font-bold text-slate-900 text-lg">SPMB</h3>
-                  <p class="text-sm text-slate-500">v1.0.3</p>
-                </div>
-                <span
-                  class="inline-flex items-center rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-xs font-medium text-emerald-600">MIT
-                  License</span>
+          <article class="price-card border border-slate-200 rounded-xl p-8 bg-white">
+            <div class="flex items-center justify-between mb-4">
+              <div>
+                <h3 class="font-bold text-slate-900 text-lg">SPMB</h3>
+                <p class="text-sm text-slate-500">v1.0.3</p>
               </div>
-              <div class="flex items-baseline gap-2 mb-4">
-                <div class="text-4xl sm:text-5xl font-extrabold text-slate-900">Rp 0</div>
-                <span class="text-sm text-slate-500">/ selamanya</span>
-              </div>
-              <p class="text-sm text-slate-600 leading-relaxed mb-8">
-                Kode sumber lengkap SPMB Online di bawah lisensi MIT. Tanpa biaya lisensi, dijalankan di server
-                sekolah sendiri, dan bebas dimodifikasi.
-              </p>
-              <div class="flex flex-wrap items-center gap-4">
-                <a href="https://drive.google.com/drive/folders/1-0T6YZukDxZ-fSbBHOgHGD9CkTpJwF_J?usp=sharing"
-                  target="_blank" rel="noopener"
-                  class="inline-flex items-center justify-center gap-2 rounded-lg bg-gradient-to-r from-emerald-600 to-teal-600 px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-emerald-500/15 transition hover:brightness-105">Download Gratis</a>
-                <a href="#fitur"
-                  class="inline-flex items-center gap-1.5 text-sm font-medium text-slate-600 hover:text-emerald-600 transition">
-                  Lihat semua fitur <i class="fas fa-arrow-right text-xs"></i>
-                </a>
-              </div>
+              <span
+                class="inline-flex items-center rounded-md border border-slate-200 bg-slate-50 px-2.5 py-1 text-xs font-medium text-slate-600">MIT
+                License</span>
+            </div>
+            <div class="flex items-baseline gap-2 mb-4">
+              <div class="text-4xl font-extrabold text-slate-900">Rp 0</div>
+              <span class="text-sm text-slate-500">/ selamanya</span>
+            </div>
+            <p class="text-sm text-slate-600 leading-relaxed mb-8">
+              Kode sumber lengkap SPMB Online di bawah lisensi MIT. Tanpa biaya lisensi, dijalankan di server
+              sekolah sendiri, dan bebas dimodifikasi.
+            </p>
+            <div class="flex flex-wrap items-center gap-4">
+              <a href="https://drive.google.com/drive/folders/1-0T6YZukDxZ-fSbBHOgHGD9CkTpJwF_J?usp=sharing"
+                target="_blank" rel="noopener"
+                class="inline-flex items-center justify-center gap-2 rounded-lg bg-emerald-600 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-emerald-700">Download Gratis</a>
+              <a href="#fitur"
+                class="inline-flex items-center gap-1.5 text-sm font-medium text-slate-600 hover:text-emerald-600 transition">
+                Lihat semua fitur <i class="fas fa-arrow-right text-xs"></i>
+              </a>
             </div>
           </article>
         </div>
@@ -794,7 +733,7 @@
     </section>
 
     <!-- MULAI -->
-    <section class="py-20 bg-gradient-to-b from-slate-50 to-white">
+    <section class="py-20 bg-slate-50">
       <div class="max-w-6xl mx-auto px-4 sm:px-6">
         <div class="max-w-2xl mb-12">
           <p class="text-sm font-medium text-slate-500 mb-3">Mulai</p>
@@ -804,53 +743,34 @@
           </p>
         </div>
         <div class="grid md:grid-cols-3 gap-6">
-          <article class="info-card relative overflow-hidden bg-white rounded-2xl border border-slate-200/80 p-7">
-            <div class="absolute -top-16 right-[-15%] w-40 h-40 rounded-full bg-indigo-500/8 blur-3xl"></div>
-            <div class="relative">
-              <div
-                class="text-3xl font-extrabold bg-gradient-to-r from-indigo-600 to-violet-600 bg-clip-text text-transparent mb-4">
-                01</div>
-              <h3 class="font-bold text-slate-900 text-lg mb-2">Download</h3>
-              <p class="text-sm text-slate-600 leading-relaxed">Pilih CMS Sekolahku, SPMB, atau keduanya. Unduh gratis
-                langsung dari halaman ini.</p>
-            </div>
+          <article class="info-card bg-white rounded-xl border border-slate-200 p-7">
+            <div class="text-2xl font-bold text-indigo-600 mb-4">01</div>
+            <h3 class="font-bold text-slate-900 text-lg mb-2">Download</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">Pilih CMS Sekolahku, SPMB, atau keduanya. Unduh gratis
+              langsung dari halaman ini.</p>
           </article>
-          <article class="info-card relative overflow-hidden bg-white rounded-2xl border border-slate-200/80 p-7">
-            <div class="absolute -top-16 right-[-15%] w-40 h-40 rounded-full bg-indigo-500/8 blur-3xl"></div>
-            <div class="relative">
-              <div
-                class="text-3xl font-extrabold bg-gradient-to-r from-indigo-600 to-violet-600 bg-clip-text text-transparent mb-4">
-                02</div>
-              <h3 class="font-bold text-slate-900 text-lg mb-2">Install &amp; konfigurasi</h3>
-              <p class="text-sm text-slate-600 leading-relaxed">Upload ke hosting, isi konfigurasi database, aplikasi
-                langsung siap dipakai.</p>
-            </div>
+          <article class="info-card bg-white rounded-xl border border-slate-200 p-7">
+            <div class="text-2xl font-bold text-indigo-600 mb-4">02</div>
+            <h3 class="font-bold text-slate-900 text-lg mb-2">Install &amp; konfigurasi</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">Upload ke hosting, isi konfigurasi database, aplikasi
+              langsung siap dipakai.</p>
           </article>
-          <article class="info-card relative overflow-hidden bg-white rounded-2xl border border-slate-200/80 p-7">
-            <div class="absolute -top-16 right-[-15%] w-40 h-40 rounded-full bg-indigo-500/8 blur-3xl"></div>
-            <div class="relative">
-              <div
-                class="text-3xl font-extrabold bg-gradient-to-r from-indigo-600 to-violet-600 bg-clip-text text-transparent mb-4">
-                03</div>
-              <h3 class="font-bold text-slate-900 text-lg mb-2">Mulai digunakan</h3>
-              <p class="text-sm text-slate-600 leading-relaxed">Kelola website sekolah atau buka pendaftaran murid baru
-                dari dashboard.</p>
-            </div>
+          <article class="info-card bg-white rounded-xl border border-slate-200 p-7">
+            <div class="text-2xl font-bold text-indigo-600 mb-4">03</div>
+            <h3 class="font-bold text-slate-900 text-lg mb-2">Mulai digunakan</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">Kelola website sekolah atau buka pendaftaran murid baru
+              dari dashboard.</p>
           </article>
         </div>
-        <div
-          class="mt-10 rounded-2xl border border-slate-200/80 bg-white p-6 sm:p-7 shadow-[0_40px_80px_-60px_rgba(15,23,42,0.9)]">
+        <div class="mt-8 rounded-xl border border-slate-200 bg-white p-6">
           <div class="flex flex-col sm:flex-row sm:items-center gap-4">
-            <div class="w-11 h-11 rounded-xl bg-emerald-50 flex items-center justify-center shrink-0">
-              <i class="fab fa-whatsapp text-emerald-600 text-lg"></i>
-            </div>
             <div class="flex-1">
               <p class="text-base font-semibold text-slate-900">Tidak ingin repot?</p>
               <p class="text-sm text-slate-600 mt-1">Kami menyediakan paket terima beres tahunan (termasuk hosting
                 &amp; domain .sch.id), jasa instalasi, dan migrasi data sesuai kebutuhan sekolah.</p>
             </div>
             <a href="https://wa.me/6285759888922?text=Halo%2C%20saya%20ingin%20konsultasi%20paket%20terima%20beres%20atau%20jasa%20instalasi%20CMS%20Sekolahku%20%2F%20SPMB." target="_blank" rel="noopener"
-              class="inline-flex items-center gap-2 rounded-lg bg-gradient-to-r from-emerald-600 to-teal-600 px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-emerald-500/15 transition hover:brightness-105 shrink-0">
+              class="inline-flex items-center justify-center gap-2 rounded-lg bg-emerald-600 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-emerald-700 shrink-0">
               <i class="fab fa-whatsapp"></i> Hubungi Kami
             </a>
           </div>
@@ -859,19 +779,19 @@
     </section>
 
     <!-- KONTAK -->
-    <section id="kontak" class="py-20 bg-gradient-to-b from-slate-950 to-slate-900 text-white">
+    <section id="kontak" class="py-20 bg-slate-900 text-white">
       <div class="max-w-6xl mx-auto px-4 sm:px-6">
         <div class="mb-8">
-          <p class="text-sm font-semibold uppercase tracking-[0.3em] text-indigo-300 mb-3">Dukungan</p>
+          <p class="text-sm font-medium text-indigo-300 mb-3">Dukungan</p>
           <h2 class="text-3xl sm:text-4xl font-bold mb-4 tracking-tight">Professional Support</h2>
-          <p class="text-lg text-slate-400 leading-relaxed">
+          <p class="text-lg text-slate-300 leading-relaxed">
             Gratis aplikasinya, terima beres operasionalnya. Pilihan layanan untuk sekolah swasta &amp; yayasan yang
             ingin website dan SPMB berjalan aman tanpa repot urus teknis.
           </p>
         </div>
 
-        <div class="mb-12 rounded-xl border border-indigo-400/20 border-l-2 border-l-indigo-400 bg-indigo-500/[0.06] px-5 py-4 sm:px-6">
-          <p class="text-sm sm:text-base text-slate-200 leading-relaxed">
+        <div class="mb-12 border-l-2 border-indigo-400 pl-5 py-1">
+          <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
             Di era AI, siapa pun bisa membuat website dalam hitungan menit. Namun menjaga keamanan, memastikan SPMB
             tetap lancar saat puncak pendaftaran, dan bertanggung jawab ketika terjadi kendala tetap membutuhkan
             pengalaman nyata.
@@ -879,40 +799,26 @@
         </div>
 
         <!-- Lapis Utama: Paket Terima Beres (Tahunan) -->
-        <div class="mb-6 flex flex-col sm:flex-row sm:items-end sm:justify-between gap-2">
-          <div>
-            <h3 class="text-xl font-bold text-white">Paket Terima Beres (Tahunan)</h3>
-            <p class="text-sm text-slate-400 mt-1">Hosting terkelola, domain <span class="text-slate-200 font-medium">.sch.id</span>, keamanan, dan pembaruan dalam satu tagihan.</p>
-          </div>
-          <span class="inline-flex w-fit items-center gap-1.5 rounded-full border border-emerald-400/25 bg-emerald-500/10 px-3 py-1 text-xs font-medium text-emerald-300">
-            <i class="fas fa-star text-[10px]"></i> Rekomendasi Sekolah Swasta
-          </span>
+        <div class="mb-6">
+          <h3 class="text-xl font-bold text-white">Paket Terima Beres (Tahunan)</h3>
+          <p class="text-sm text-slate-400 mt-1">Hosting terkelola, domain <span class="text-slate-200 font-medium">.sch.id</span>, keamanan, dan pembaruan dalam satu tagihan.</p>
         </div>
 
         <div class="grid md:grid-cols-2 gap-6">
           <!-- Managed CMS -->
-          <article
-            class="relative overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-slate-900 to-slate-950 p-6 sm:p-7 flex flex-col">
-            <div class="absolute -top-24 right-[-10%] w-64 h-64 rounded-full bg-indigo-500/15 blur-3xl"></div>
-            <div class="relative flex items-start justify-between gap-3 mb-5">
-              <div class="flex items-center gap-3.5">
-                <div class="w-11 h-11 rounded-xl bg-indigo-500/20 flex items-center justify-center shrink-0">
-                  <i class="fas fa-globe text-indigo-300"></i>
-                </div>
-                <div>
-                  <h4 class="font-bold text-white text-lg leading-snug">Managed CMS</h4>
-                  <p class="text-xs text-slate-400">CMS Sekolahku v3.2.0</p>
-                </div>
-              </div>
+          <article class="rounded-xl border border-slate-700 bg-slate-800/40 p-6 sm:p-7 flex flex-col">
+            <div class="mb-5">
+              <h4 class="font-bold text-white text-lg leading-snug">Managed CMS</h4>
+              <p class="text-xs text-slate-400 mt-0.5">CMS Sekolahku v3.2.0</p>
             </div>
-            <div class="relative flex items-baseline gap-2 mb-3">
+            <div class="flex items-baseline gap-2 mb-3">
               <span class="text-3xl font-extrabold text-white">Rp750.000</span>
               <span class="text-xs text-slate-400">/ tahun</span>
             </div>
-            <p class="relative text-sm text-slate-300 leading-relaxed mb-6">
+            <p class="text-sm text-slate-300 leading-relaxed mb-6">
               Website profil sekolah terkelola penuh agar selalu aktif, aman, dan diperbarui.
             </p>
-            <ul class="relative space-y-2.5 text-sm text-slate-300 mb-8">
+            <ul class="space-y-2.5 text-sm text-slate-300 mb-8">
               <li class="flex items-start gap-2.5">
                 <i class="fas fa-check text-indigo-400 mt-1 text-xs shrink-0"></i>
                 <span>Hosting terkelola, SSL &amp; domain .sch.id</span>
@@ -934,39 +840,32 @@
                 <span>Invoice &amp; kuitansi resmi yayasan</span>
               </li>
             </ul>
-            <div class="relative mt-auto">
+            <div class="mt-auto">
               <a href="https://wa.me/6285759888922?text=Halo%2C%20saya%20tertarik%20dengan%20Paket%20Managed%20CMS%20(Rp750.000%2Ftahun)%20untuk%20sekolah%20kami." target="_blank" rel="noopener"
-                class="inline-flex w-full items-center justify-center gap-2 rounded-lg border border-white/15 bg-white/5 px-5 py-2.5 text-sm font-semibold text-white transition hover:border-indigo-400/50 hover:bg-indigo-500/15">
+                class="inline-flex w-full items-center justify-center gap-2 rounded-lg border border-slate-600 bg-slate-800 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-slate-700">
                 <i class="fab fa-whatsapp"></i> Pilih Managed CMS
               </a>
             </div>
           </article>
 
-          <!-- Managed Lengkap (Highlight) -->
-          <article
-            class="relative overflow-hidden rounded-2xl border border-emerald-400/50 ring-1 ring-emerald-400/30 bg-gradient-to-br from-slate-900 via-slate-900 to-emerald-950/30 p-6 sm:p-7 flex flex-col shadow-[0_30px_70px_-30px_rgba(16,185,129,0.45)]">
-            <div class="absolute -top-24 right-[-10%] w-64 h-64 rounded-full bg-emerald-500/20 blur-3xl"></div>
-            <div class="relative flex items-start justify-between gap-3 mb-5">
-              <div class="flex items-center gap-3.5">
-                <div class="w-11 h-11 rounded-xl bg-emerald-500/20 flex items-center justify-center shrink-0">
-                  <i class="fas fa-shield-alt text-emerald-300"></i>
-                </div>
-                <div>
-                  <h4 class="font-bold text-white text-lg leading-snug">Managed Lengkap</h4>
-                  <p class="text-xs text-slate-400">CMS Sekolahku + SPMB</p>
-                </div>
+          <!-- Managed Lengkap -->
+          <article class="rounded-xl border border-emerald-500/70 bg-slate-800/60 p-6 sm:p-7 flex flex-col">
+            <div class="flex items-start justify-between gap-3 mb-5">
+              <div>
+                <h4 class="font-bold text-white text-lg leading-snug">Managed Lengkap</h4>
+                <p class="text-xs text-slate-400 mt-0.5">CMS Sekolahku + SPMB</p>
               </div>
               <span
-                class="inline-flex items-center rounded-full border border-emerald-400/40 bg-emerald-500/20 px-2.5 py-1 text-xs font-semibold text-emerald-200 shrink-0">Paling Dipilih</span>
+                class="inline-flex items-center rounded-md bg-emerald-600/20 px-2.5 py-1 text-xs font-medium text-emerald-300 shrink-0">Paling Dipilih</span>
             </div>
-            <div class="relative flex items-baseline gap-2 mb-3">
+            <div class="flex items-baseline gap-2 mb-3">
               <span class="text-3xl font-extrabold text-white">Rp1.250.000</span>
               <span class="text-xs text-slate-400">/ tahun</span>
             </div>
-            <p class="relative text-sm text-slate-300 leading-relaxed mb-6">
+            <p class="text-sm text-slate-300 leading-relaxed mb-6">
               Website profil &amp; SPMB online dalam satu layanan terkelola sepanjang tahun ajaran.
             </p>
-            <ul class="relative space-y-2.5 text-sm text-slate-200 mb-8">
+            <ul class="space-y-2.5 text-sm text-slate-200 mb-8">
               <li class="flex items-start gap-2.5">
                 <i class="fas fa-check text-emerald-400 mt-1 text-xs shrink-0"></i>
                 <span>Semua layanan <span class="font-semibold text-white">Managed CMS</span></span>
@@ -984,9 +883,9 @@
                 <span>Invoice &amp; kuitansi resmi yayasan</span>
               </li>
             </ul>
-            <div class="relative mt-auto">
+            <div class="mt-auto">
               <a href="https://wa.me/6285759888922?text=Halo%2C%20saya%20tertarik%20dengan%20Paket%20Managed%20Lengkap%20CMS%20%2B%20SPMB%20(Rp1.250.000%2Ftahun)%20untuk%20sekolah%20kami." target="_blank" rel="noopener"
-                class="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-gradient-to-r from-emerald-500 to-teal-500 px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-emerald-500/25 transition hover:brightness-105">
+                class="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-emerald-600 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-emerald-700">
                 <i class="fab fa-whatsapp"></i> Pilih Managed Lengkap
               </a>
             </div>
@@ -994,113 +893,96 @@
         </div>
 
         <p class="mt-4 text-xs text-slate-400 leading-relaxed">
-          <i class="fas fa-info-circle text-slate-500 mr-1.5"></i> Harga paket tahunan sudah termasuk registrasi /
-          perpanjangan domain <span class="text-slate-300 font-medium">.sch.id</span> (selama dokumen persyaratan
-          dilengkapi pihak sekolah). Belum termasuk pengisian konten harian maupun pengembangan fitur kustom.
+          Harga paket tahunan sudah termasuk registrasi / perpanjangan domain <span class="text-slate-300 font-medium">.sch.id</span>
+          (selama dokumen persyaratan dilengkapi pihak sekolah). Belum termasuk pengisian konten harian maupun pengembangan fitur kustom.
         </p>
 
         <!-- Lapis Sekunder: Layanan Sekali Bayar (Hosting Sendiri) -->
-        <div class="mt-12 pt-10 border-t border-white/10">
+        <div class="mt-12 pt-10 border-t border-slate-800">
           <div class="mb-6">
             <h3 class="text-lg font-bold text-white">Layanan Sekali Bayar</h3>
             <p class="text-sm text-slate-400 mt-1">Untuk sekolah yang sudah memiliki domain &amp; hosting sendiri.</p>
           </div>
           <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
             <!-- Instalasi CMS -->
-            <article class="rounded-xl border border-white/10 bg-white/[0.03] p-5 flex flex-col">
+            <article class="rounded-xl border border-slate-700/80 bg-slate-800/30 p-5 flex flex-col">
               <div class="flex items-center justify-between gap-2 mb-3">
-                <div class="w-9 h-9 rounded-lg bg-indigo-500/20 flex items-center justify-center shrink-0">
-                  <i class="fas fa-globe text-indigo-300 text-sm"></i>
-                </div>
-                <span class="rounded-full border border-indigo-400/20 bg-indigo-500/10 px-2 py-0.5 text-[11px] font-medium text-indigo-300">v3.2.0</span>
+                <h4 class="font-semibold text-white text-sm leading-snug">Instalasi CMS</h4>
+                <span class="rounded-md bg-slate-800 px-2 py-0.5 text-[11px] font-medium text-slate-300">v3.2.0</span>
               </div>
-              <h4 class="font-semibold text-white text-sm leading-snug mb-1">Instalasi CMS Sekolahku</h4>
               <div class="flex items-baseline gap-1.5 mb-2.5">
-                <span class="text-xl font-extrabold text-white">Rp150.000</span>
+                <span class="text-xl font-bold text-white">Rp150.000</span>
                 <span class="text-[11px] text-slate-400">/ instalasi</span>
               </div>
               <p class="text-xs text-slate-400 leading-relaxed mb-4">
                 Instalasi &amp; konfigurasi website profil sekolah di shared hosting Anda hingga siap dipakai.
               </p>
               <a href="https://wa.me/6285759888922?text=Halo%2C%20saya%20tertarik%20dengan%20Jasa%20Instalasi%20CMS%20Sekolahku%20v3.2.0%20(Rp150.000)." target="_blank" rel="noopener"
-                class="mt-auto inline-flex items-center justify-center gap-1.5 rounded-lg border border-white/15 bg-white/5 px-3.5 py-2 text-xs font-semibold text-white transition hover:border-emerald-400/40 hover:bg-emerald-500/10">
+                class="mt-auto inline-flex items-center justify-center gap-1.5 rounded-lg border border-slate-600 px-3.5 py-2 text-xs font-semibold text-white transition hover:bg-slate-800">
                 <i class="fab fa-whatsapp text-emerald-400"></i> Pesan
               </a>
             </article>
 
             <!-- Instalasi SPMB -->
-            <article class="rounded-xl border border-white/10 bg-white/[0.03] p-5 flex flex-col">
+            <article class="rounded-xl border border-slate-700/80 bg-slate-800/30 p-5 flex flex-col">
               <div class="flex items-center justify-between gap-2 mb-3">
-                <div class="w-9 h-9 rounded-lg bg-emerald-500/20 flex items-center justify-center shrink-0">
-                  <i class="fas fa-graduation-cap text-emerald-300 text-sm"></i>
-                </div>
-                <span class="rounded-full border border-emerald-400/20 bg-emerald-500/10 px-2 py-0.5 text-[11px] font-medium text-emerald-300">v1.0.3</span>
+                <h4 class="font-semibold text-white text-sm leading-snug">Instalasi SPMB</h4>
+                <span class="rounded-md bg-slate-800 px-2 py-0.5 text-[11px] font-medium text-slate-300">v1.0.3</span>
               </div>
-              <h4 class="font-semibold text-white text-sm leading-snug mb-1">Instalasi SPMB</h4>
               <div class="flex items-baseline gap-1.5 mb-2.5">
-                <span class="text-xl font-extrabold text-white">Rp150.000</span>
+                <span class="text-xl font-bold text-white">Rp150.000</span>
                 <span class="text-[11px] text-slate-400">/ instalasi</span>
               </div>
               <p class="text-xs text-slate-400 leading-relaxed mb-4">
                 Instalasi &amp; konfigurasi SPMB Online di shared hosting Anda hingga siap menerima pendaftar.
               </p>
               <a href="https://wa.me/6285759888922?text=Halo%2C%20saya%20tertarik%20dengan%20Jasa%20Instalasi%20SPMB%20v1.0.3%20(Rp150.000)." target="_blank" rel="noopener"
-                class="mt-auto inline-flex items-center justify-center gap-1.5 rounded-lg border border-white/15 bg-white/5 px-3.5 py-2 text-xs font-semibold text-white transition hover:border-emerald-400/40 hover:bg-emerald-500/10">
+                class="mt-auto inline-flex items-center justify-center gap-1.5 rounded-lg border border-slate-600 px-3.5 py-2 text-xs font-semibold text-white transition hover:bg-slate-800">
                 <i class="fab fa-whatsapp text-emerald-400"></i> Pesan
               </a>
             </article>
 
             <!-- Bundling -->
-            <article class="rounded-xl border border-emerald-400/25 bg-white/[0.03] p-5 flex flex-col">
+            <article class="rounded-xl border border-emerald-500/40 bg-slate-800/30 p-5 flex flex-col">
               <div class="flex items-center justify-between gap-2 mb-3">
-                <div class="w-9 h-9 rounded-lg bg-violet-500/20 flex items-center justify-center shrink-0">
-                  <i class="fas fa-layer-group text-violet-300 text-sm"></i>
-                </div>
-                <span class="rounded-full border border-emerald-400/30 bg-emerald-500/15 px-2 py-0.5 text-[11px] font-semibold text-emerald-300">Hemat Rp50rb</span>
+                <h4 class="font-semibold text-white text-sm leading-snug">Bundling CMS + SPMB</h4>
+                <span class="rounded-md bg-emerald-600/20 px-2 py-0.5 text-[11px] font-medium text-emerald-300 shrink-0">Hemat 50rb</span>
               </div>
-              <h4 class="font-semibold text-white text-sm leading-snug mb-1">Bundling CMS + SPMB</h4>
               <div class="flex items-baseline gap-2 mb-2.5">
-                <span class="text-xl font-extrabold text-white">Rp250.000</span>
+                <span class="text-xl font-bold text-white">Rp250.000</span>
                 <span class="text-xs text-slate-500 line-through">Rp300.000</span>
               </div>
               <p class="text-xs text-slate-400 leading-relaxed mb-4">
                 Instalasi CMS &amp; SPMB sekaligus di domain utama dan subdomain (mis. spmb.sekolah.sch.id).
               </p>
               <a href="https://wa.me/6285759888922?text=Halo%2C%20saya%20tertarik%20dengan%20Paket%20Bundling%20Instalasi%20CMS%20%2B%20SPMB%20(Rp250.000)." target="_blank" rel="noopener"
-                class="mt-auto inline-flex items-center justify-center gap-1.5 rounded-lg border border-emerald-400/35 bg-emerald-500/15 px-3.5 py-2 text-xs font-semibold text-emerald-200 transition hover:bg-emerald-500/25">
+                class="mt-auto inline-flex items-center justify-center gap-1.5 rounded-lg border border-emerald-500/50 bg-emerald-600/15 px-3.5 py-2 text-xs font-semibold text-emerald-300 transition hover:bg-emerald-600/25">
                 <i class="fab fa-whatsapp"></i> Ambil Bundling
               </a>
             </article>
 
             <!-- Upgrade -->
-            <article class="rounded-xl border border-indigo-400/25 bg-white/[0.03] p-5 flex flex-col">
+            <article class="rounded-xl border border-slate-700/80 bg-slate-800/30 p-5 flex flex-col">
               <div class="flex items-center justify-between gap-2 mb-3">
-                <div class="w-9 h-9 rounded-lg bg-indigo-500/20 flex items-center justify-center shrink-0">
-                  <i class="fas fa-arrow-up text-indigo-300 text-sm"></i>
-                </div>
-                <span class="rounded-full border border-indigo-400/30 bg-indigo-500/15 px-2 py-0.5 text-[11px] font-semibold text-indigo-300">Migrasi Data</span>
+                <h4 class="font-semibold text-white text-sm leading-snug">Upgrade v2.x → v3.2</h4>
+                <span class="rounded-md bg-slate-800 px-2 py-0.5 text-[11px] font-medium text-slate-300 shrink-0">Migrasi</span>
               </div>
-              <h4 class="font-semibold text-white text-sm leading-snug mb-1">Upgrade v2.x ke v3.2.0</h4>
               <div class="flex items-baseline gap-1.5 mb-2.5">
-                <span class="text-xl font-extrabold text-white">Rp375.000</span>
+                <span class="text-xl font-bold text-white">Rp375.000</span>
                 <span class="text-[11px] text-slate-400">/ paket</span>
               </div>
               <p class="text-xs text-slate-400 leading-relaxed mb-4">
                 Instalasi bersih &amp; migrasi seluruh data lama. <span class="text-emerald-300 font-medium">Bonus: install SPMB v1.0.3.</span>
               </p>
               <a href="https://wa.me/6285759888922?text=Halo%2C%20saya%20tertarik%20dengan%20Jasa%20Upgrade%20CMS%20Sekolahku%202.x%20ke%20v3.2.0%20(Rp375.000)." target="_blank" rel="noopener"
-                class="mt-auto inline-flex items-center justify-center gap-1.5 rounded-lg border border-white/15 bg-white/5 px-3.5 py-2 text-xs font-semibold text-white transition hover:border-indigo-400/40 hover:bg-indigo-500/15">
+                class="mt-auto inline-flex items-center justify-center gap-1.5 rounded-lg border border-slate-600 px-3.5 py-2 text-xs font-semibold text-white transition hover:bg-slate-800">
                 <i class="fab fa-whatsapp text-emerald-400"></i> Pesan Upgrade
               </a>
             </article>
           </div>
 
           <!-- Syarat Hosting Siap Pakai (khusus layanan sekali bayar) -->
-          <div
-            class="mt-5 rounded-xl border border-white/10 bg-white/[0.02] p-4 sm:px-5 flex flex-col sm:flex-row sm:items-center gap-3.5">
-            <div class="w-9 h-9 rounded-lg bg-amber-500/15 flex items-center justify-center shrink-0">
-              <i class="fas fa-server text-amber-300 text-xs"></i>
-            </div>
+          <div class="mt-5 rounded-xl border border-slate-800 bg-slate-800/30 p-4 sm:px-5">
             <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
               <span class="font-semibold text-white">Syarat Hosting Siap Pakai</span> <span class="text-slate-400">(khusus layanan sekali bayar):</span>
               Domain &amp; shared hosting sudah aktif, akses panel hosting (cPanel/DirectAdmin/sejenisnya) tersedia, serta
@@ -1111,37 +993,27 @@
         </div>
 
         <!-- Lapis Tambahan: Add-On Opsional -->
-        <div class="mt-12 pt-10 border-t border-white/10">
+        <div class="mt-12 pt-10 border-t border-slate-800">
           <div class="mb-6">
             <h3 class="text-lg font-bold text-white">Layanan Tambahan (Add-On)</h3>
             <p class="text-sm text-slate-400 mt-1">Opsional sesuai kebutuhan sekolah — hubungi kami untuk estimasi biaya.</p>
           </div>
           <div class="grid sm:grid-cols-2 gap-4">
             <a href="https://wa.me/6285759888922?text=Halo%2C%20mohon%20estimasi%20biaya%20untuk%20add-on%20Input%20Konten%20Awal%20dan%20Training%20Operator." target="_blank" rel="noopener"
-              class="contact-card flex items-start gap-3.5 rounded-xl border border-white/10 bg-white/5 p-4">
-              <div class="w-9 h-9 rounded-lg bg-sky-500/20 flex items-center justify-center shrink-0 mt-0.5">
-                <i class="fas fa-chalkboard-teacher text-sky-300 text-sm"></i>
-              </div>
-              <div class="min-w-0">
-                <div class="text-sm font-semibold text-white leading-snug">Konten Awal &amp; Training</div>
-                <p class="text-xs text-slate-400 mt-1 leading-relaxed">Input profil, visi-misi, materi awal, dan pelatihan operator via Zoom.</p>
-              </div>
+              class="contact-card block rounded-xl border border-slate-700/80 bg-slate-800/30 p-5">
+              <div class="text-sm font-semibold text-white leading-snug">Konten Awal &amp; Training</div>
+              <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">Input profil, visi-misi, materi awal, dan pelatihan operator via Zoom.</p>
             </a>
             <a href="https://wa.me/6285759888922?text=Halo%2C%20mohon%20estimasi%20biaya%20untuk%20jasa%20Pembersihan%20Malware%2FJudol%20dan%20Hardening%20Keamanan." target="_blank" rel="noopener"
-              class="contact-card flex items-start gap-3.5 rounded-xl border border-white/10 bg-white/5 p-4">
-              <div class="w-9 h-9 rounded-lg bg-amber-500/20 flex items-center justify-center shrink-0 mt-0.5">
-                <i class="fas fa-shield-virus text-amber-300 text-sm"></i>
-              </div>
-              <div class="min-w-0">
-                <div class="text-sm font-semibold text-white leading-snug">Pembersihan &amp; Hardening</div>
-                <p class="text-xs text-slate-400 mt-1 leading-relaxed">Pemulihan web terkena malware/judol dan penguatan keamanan.</p>
-              </div>
+              class="contact-card block rounded-xl border border-slate-700/80 bg-slate-800/30 p-5">
+              <div class="text-sm font-semibold text-white leading-snug">Pembersihan &amp; Hardening</div>
+              <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">Pemulihan web terkena malware/judol dan penguatan keamanan.</p>
             </a>
           </div>
         </div>
 
         <!-- Saluran Komunikasi -->
-        <div class="mt-12 pt-10 border-t border-white/10">
+        <div class="mt-12 pt-10 border-t border-slate-800">
           <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6">
             <div>
               <h3 class="font-bold text-white text-lg">Hubungi Kami</h3>
@@ -1149,46 +1021,38 @@
                 kebutuhan khusus sekolah Anda.</p>
             </div>
             <a href="https://wa.me/6285759888922?text=Halo%2C%20saya%20ingin%20konsultasi%20terkait%20CMS%20Sekolahku%20atau%20SPMB%20untuk%20sekolah%20kami." target="_blank" rel="noopener"
-              class="inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-500 px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-emerald-500/15 transition hover:brightness-105 shrink-0">
+              class="inline-flex items-center justify-center gap-2 rounded-lg bg-emerald-600 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-emerald-700 shrink-0">
               <i class="fab fa-whatsapp"></i> Konsultasi via WhatsApp
             </a>
           </div>
           <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
             <a href="mailto:4ntonsofyan@gmail.com"
-              class="contact-card flex items-center gap-3.5 rounded-xl border border-white/10 bg-white/5 px-4 py-3.5">
-              <div class="w-10 h-10 rounded-xl bg-indigo-500/20 flex items-center justify-center shrink-0">
-                <i class="fas fa-envelope text-indigo-300"></i>
-              </div>
+              class="contact-card flex items-center gap-3.5 rounded-xl border border-slate-700/80 bg-slate-800/30 px-4 py-3.5">
+              <i class="fas fa-envelope text-slate-300 w-5 text-center shrink-0"></i>
               <div class="min-w-0 flex-1">
                 <div class="text-sm font-semibold leading-snug">Email</div>
                 <div class="text-xs text-slate-400 truncate">4ntonsofyan@gmail.com</div>
               </div>
             </a>
             <a href="https://wa.me/6285759888922" target="_blank" rel="noopener"
-              class="contact-card flex items-center gap-3.5 rounded-xl border border-white/10 bg-white/5 px-4 py-3.5">
-              <div class="w-10 h-10 rounded-xl bg-emerald-500/20 flex items-center justify-center shrink-0">
-                <i class="fab fa-whatsapp text-emerald-300"></i>
-              </div>
+              class="contact-card flex items-center gap-3.5 rounded-xl border border-slate-700/80 bg-slate-800/30 px-4 py-3.5">
+              <i class="fab fa-whatsapp text-emerald-400 w-5 text-center shrink-0"></i>
               <div class="min-w-0 flex-1">
                 <div class="text-sm font-semibold leading-snug">WhatsApp</div>
                 <div class="text-xs text-slate-400">0857 5988 8922</div>
               </div>
             </a>
             <a href="https://www.facebook.com/antonsofyan/" target="_blank" rel="noopener"
-              class="contact-card flex items-center gap-3.5 rounded-xl border border-white/10 bg-white/5 px-4 py-3.5">
-              <div class="w-10 h-10 rounded-xl bg-blue-500/20 flex items-center justify-center shrink-0">
-                <i class="fab fa-facebook text-blue-300"></i>
-              </div>
+              class="contact-card flex items-center gap-3.5 rounded-xl border border-slate-700/80 bg-slate-800/30 px-4 py-3.5">
+              <i class="fab fa-facebook text-slate-300 w-5 text-center shrink-0"></i>
               <div class="min-w-0 flex-1">
                 <div class="text-sm font-semibold leading-snug">Facebook</div>
                 <div class="text-xs text-slate-400">Anton Sofyan</div>
               </div>
             </a>
             <a href="https://www.facebook.com/groups/cmssekolahku" target="_blank" rel="noopener"
-              class="contact-card flex items-center gap-3.5 rounded-xl border border-white/10 bg-white/5 px-4 py-3.5">
-              <div class="w-10 h-10 rounded-xl bg-sky-500/20 flex items-center justify-center shrink-0">
-                <i class="fas fa-users text-sky-300"></i>
-              </div>
+              class="contact-card flex items-center gap-3.5 rounded-xl border border-slate-700/80 bg-slate-800/30 px-4 py-3.5">
+              <i class="fas fa-users text-slate-300 w-5 text-center shrink-0"></i>
               <div class="min-w-0 flex-1">
                 <div class="text-sm font-semibold leading-snug">Group Diskusi</div>
                 <div class="text-xs text-slate-400">Facebook Group</div>
