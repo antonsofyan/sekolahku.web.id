@@ -8,7 +8,7 @@
   <meta name="description"
     content="Ekosistem aplikasi open source untuk sekolah Indonesia: CMS Sekolahku (website profil sekolah) &amp; SPMB (penerimaan murid baru online). Berbasis CodeIgniter 4 + MySQL. Gratis selamanya.">
   <meta name="keywords"
-    content="CMS, Website Sekolah Gratis, Cara Membuat Website Sekolah, contoh website sekolah, fitur website sekolah, Sekolah, Website, Internet, Situs, CMS Sekolah, Web Sekolah, Aplikasi Sekolah, SPMB Online, PSB Online, Penerimaan Siswa Baru Online, Kurikulum 2013, SD, SMP, SMA, Aliyah, MTs, SMK">
+    content="CMS, Website Sekolah Gratis, Cara Membuat Website Sekolah, contoh website sekolah, fitur website sekolah, Sekolah, Website, Internet, Situs, CMS Sekolah, Web Sekolah, Aplikasi Sekolah, SPMB Online, Penerimaan Siswa Baru Online, SD, SMP, SMA, Aliyah, MTs, SMK">
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -34,30 +34,6 @@
       background: rgba(255, 255, 255, 0.98);
     }
 
-    .hero-bg {
-      background: radial-gradient(ellipse at top, #1e293b 0%, #0f172a 55%);
-    }
-
-    .hero-bg::before {
-      content: '';
-      position: absolute;
-      inset: 0;
-      background: radial-gradient(ellipse 70% 60% at 50% 0%, rgba(99, 102, 241, 0.18) 0%, transparent 70%);
-      pointer-events: none;
-    }
-
-    .hero-grid {
-      background-image: linear-gradient(rgba(148, 163, 184, 0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(148, 163, 184, 0.06) 1px, transparent 1px);
-      background-size: 80px 80px;
-      mask-image: radial-gradient(ellipse 60% 40% at 50% 0%, black 0%, transparent 70%);
-      -webkit-mask-image: radial-gradient(ellipse 60% 40% at 50% 0%, black 0%, transparent 70%);
-    }
-
-    .hero-orb {
-      filter: blur(80px);
-      opacity: 0.5;
-    }
-
     .btn-primary {
       background: #4f46e5;
       box-shadow: 0 1px 1px rgba(15, 23, 42, 0.01), 0 10px 30px -16px rgba(79, 70, 229, 0.9);
@@ -71,45 +47,6 @@
 
     .btn-primary:active {
       transform: translateY(1px);
-    }
-
-    .btn-ghost {
-      transition: border-color 0.2s ease, color 0.2s ease, background 0.2s ease;
-    }
-
-    .btn-ghost:hover {
-      border-color: rgba(148, 163, 184, 0.9);
-      background: rgba(255, 255, 255, 0.02);
-    }
-
-    .card {
-      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
-      border: 1px solid rgba(226, 232, 240, 0.9);
-    }
-
-    .card:hover {
-      transform: translateY(-6px);
-      box-shadow: 0 1px 1px rgba(15, 23, 42, 0.01), 0 40px 70px -40px rgba(79, 70, 229, 0.28);
-      border-color: rgba(165, 180, 252, 0.8);
-    }
-
-    .card-glow::before {
-      content: '';
-      position: absolute;
-      inset: -1px;
-      border-radius: inherit;
-      padding: 1px;
-      background: radial-gradient(120% 120% at 50% 0%, rgba(129, 140, 248, 0.25) 0%, transparent 70%);
-      -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
-      -webkit-mask-composite: xor;
-      mask-composite: exclude;
-      pointer-events: none;
-      opacity: 0;
-      transition: opacity 0.25s ease;
-    }
-
-    .card-glow:hover::before {
-      opacity: 1;
     }
 
     .feature-item {
@@ -223,14 +160,6 @@
       box-shadow: 0 20px 40px -20px rgba(99, 102, 241, 0.9);
     }
 
-    .group:hover .arrow-move {
-      transform: translateX(4px);
-    }
-
-    .arrow-move {
-      transition: transform 0.2s ease;
-    }
-
     .step-num {
       counter-increment: step;
     }
@@ -243,22 +172,6 @@
       line-height: 1;
     }
 
-    .fade-in-up {
-      animation: fade-in-up 0.8s ease both;
-    }
-
-    @keyframes fade-in-up {
-      from {
-        opacity: 0;
-        transform: translateY(12px);
-      }
-
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
-    }
-
     @media (prefers-reduced-motion: reduce) {
 
       *,
@@ -268,10 +181,6 @@
         animation-iteration-count: 1 !important;
         transition-duration: 0.01ms !important;
         scroll-behavior: auto !important;
-      }
-
-      .fade-in-up {
-        animation: none;
       }
     }
   </style>
@@ -332,7 +241,7 @@
               <i class="fas fa-check text-emerald-400"></i> 1.842+ sekolah
             </span>
             <span class="flex items-center gap-2">
-              <i class="fas fa-check text-emerald-400"></i> 15+ tahun pengembangan
+              <i class="fas fa-check text-emerald-400"></i> 15+ tahun pengalaman sebagai developer
             </span>
             <span class="flex items-center gap-2">
               <i class="fas fa-check text-emerald-400"></i> 100% open source
@@ -354,7 +263,7 @@
         </div>
         <div class="grid md:grid-cols-2 gap-6">
           <!-- CMS -->
-          <article class="bg-white rounded-xl border border-slate-200 p-8">
+          <article class="bg-white rounded-xl border border-slate-200 p-8 flex flex-col">
             <div class="flex items-center gap-3 mb-4">
               <div class="w-10 h-10 rounded-lg bg-indigo-50 flex items-center justify-center">
                 <i class="fas fa-globe text-indigo-600"></i>
@@ -364,34 +273,19 @@
                 <p class="text-xs text-slate-500">v3.2.0</p>
               </div>
             </div>
-            <p class="text-slate-600 text-sm leading-relaxed mb-6">
+            <p class="text-slate-600 text-sm leading-relaxed mb-8">
               Website profil sekolah dengan editor visual, menu drag-and-drop, 3 tema tampilan, dan modul berita,
               agenda, galeri, guru, prestasi, ekstrakurikuler, program, testimoni, FAQ, download.
             </p>
-            <ul class="space-y-2 mb-8">
-              <li class="flex items-center gap-2 text-sm text-slate-600"><i
-                  class="fas fa-check text-indigo-500 text-xs"></i> Halaman statis &amp; editor WYSIWYG</li>
-              <li class="flex items-center gap-2 text-sm text-slate-600"><i
-                  class="fas fa-check text-indigo-500 text-xs"></i> 13 halaman bawaan</li>
-              <li class="flex items-center gap-2 text-sm text-slate-600"><i
-                  class="fas fa-check text-indigo-500 text-xs"></i> Menu multi-level drag &amp; drop</li>
-              <li class="flex items-center gap-2 text-sm text-slate-600"><i
-                  class="fas fa-check text-indigo-500 text-xs"></i> 3 tema tampilan</li>
-              <li class="flex items-center gap-2 text-sm text-slate-600"><i
-                  class="fas fa-check text-indigo-500 text-xs"></i> Berita, agenda, galeri, guru, prestasi</li>
-              <li class="flex items-center gap-2 text-sm text-slate-600"><i
-                  class="fas fa-check text-indigo-500 text-xs"></i> SEO, CSRF, cache</li>
-            </ul>
-            <div class="flex gap-3">
+            <div class="flex gap-3 mt-auto">
               <a href="https://cms.sekolahku.web.id/" target="_blank" rel="noopener"
                 class="flex-1 text-center border border-slate-200 text-slate-700 px-4 py-2.5 rounded-lg text-sm font-medium hover:bg-slate-50 transition">Demo</a>
-              <a href="https://drive.google.com/drive/folders/1pL2tXABhzJ4Y8hvWGZ6fwIonap2SfeM2" target="_blank"
-                rel="noopener"
-                class="flex-1 text-center bg-indigo-600 text-white px-4 py-2.5 rounded-lg text-sm font-semibold hover:bg-indigo-700 transition">Download</a>
+              <a href="#fitur"
+                class="flex-1 text-center bg-indigo-600 text-white px-4 py-2.5 rounded-lg text-sm font-semibold hover:bg-indigo-700 transition">Lihat Fitur</a>
             </div>
           </article>
           <!-- SPMB -->
-          <article class="bg-white rounded-xl border border-slate-200 p-8">
+          <article class="bg-white rounded-xl border border-slate-200 p-8 flex flex-col">
             <div class="flex items-center gap-3 mb-4">
               <div class="w-10 h-10 rounded-lg bg-emerald-50 flex items-center justify-center">
                 <i class="fas fa-graduation-cap text-emerald-600"></i>
@@ -401,30 +295,15 @@
                 <p class="text-xs text-slate-500">v1.0.3</p>
               </div>
             </div>
-            <p class="text-slate-600 text-sm leading-relaxed mb-6">
+            <p class="text-slate-600 text-sm leading-relaxed mb-8">
               Penerimaan murid baru online untuk 7 jenjang (SD hingga Aliyah). 10 langkah multi-step, persyaratan
               hybrid, keamanan berlapis, dashboard real-time.
             </p>
-            <ul class="space-y-2 mb-8">
-              <li class="flex items-center gap-2 text-sm text-slate-600"><i
-                  class="fas fa-check text-emerald-500 text-xs"></i> 7 jenjang dalam 1 instalasi</li>
-              <li class="flex items-center gap-2 text-sm text-slate-600"><i
-                  class="fas fa-check text-emerald-500 text-xs"></i> Pendaftaran 10 langkah bertahap</li>
-              <li class="flex items-center gap-2 text-sm text-slate-600"><i
-                  class="fas fa-check text-emerald-500 text-xs"></i> Persyaratan umum &amp; khusus</li>
-              <li class="flex items-center gap-2 text-sm text-slate-600"><i
-                  class="fas fa-check text-emerald-500 text-xs"></i> Keamanan 7 lapisan</li>
-              <li class="flex items-center gap-2 text-sm text-slate-600"><i
-                  class="fas fa-check text-emerald-500 text-xs"></i> Dashboard &amp; laporan real-time</li>
-              <li class="flex items-center gap-2 text-sm text-slate-600"><i
-                  class="fas fa-check text-emerald-500 text-xs"></i> Cetak formulir PDF</li>
-            </ul>
-            <div class="flex gap-3">
+            <div class="flex gap-3 mt-auto">
               <a href="https://spmb.sekolahku.web.id/" target="_blank" rel="noopener"
                 class="flex-1 text-center border border-slate-200 text-slate-700 px-4 py-2.5 rounded-lg text-sm font-medium hover:bg-slate-50 transition">Demo</a>
-              <a href="https://drive.google.com/drive/folders/1-0T6YZukDxZ-fSbBHOgHGD9CkTpJwF_J?usp=sharing"
-                target="_blank" rel="noopener"
-                class="flex-1 text-center bg-emerald-600 text-white px-4 py-2.5 rounded-lg text-sm font-semibold hover:bg-emerald-700 transition">Download</a>
+              <a href="#fitur"
+                class="flex-1 text-center bg-emerald-600 text-white px-4 py-2.5 rounded-lg text-sm font-semibold hover:bg-emerald-700 transition">Lihat Fitur</a>
             </div>
           </article>
         </div>
@@ -463,7 +342,7 @@
                   <i class="fas fa-chevron-down text-xs text-slate-400 transition-transform group-open:rotate-180"></i>
                 </summary>
                 <div class="px-5 pb-5 text-sm text-slate-500 leading-relaxed">
-                  Buat halaman profil, visi-misi, kontak. Editor WYSIWYG dengan pratinjau langsung, SEO otomatis. 13
+                  Buat halaman profil, visi-misi, kontak. Editor WYSIWYG dengan pratinjau langsung, SEO otomatis. 12
                   halaman bawaan (profil, program, guru, prestasi, ekskul, testimoni, galeri, agenda, FAQ, berita,
                   download, kontak).
                 </div>
@@ -748,7 +627,7 @@
           </div>
           <div class="bg-white rounded-2xl border border-slate-200/80 p-8 text-center">
             <div class="text-5xl font-extrabold tracking-tight text-indigo-600 mb-2">15+</div>
-            <p class="text-sm text-slate-600">Tahun pengembangan</p>
+            <p class="text-sm text-slate-600">Tahun pengalaman sebagai developer</p>
           </div>
         </div>
 
@@ -845,31 +724,22 @@
                   class="inline-flex items-center rounded-full border border-indigo-200 bg-indigo-50 px-3 py-1 text-xs font-medium text-indigo-600">MIT
                   License</span>
               </div>
-              <div class="flex items-baseline gap-2 mb-8">
+              <div class="flex items-baseline gap-2 mb-4">
                 <div class="text-4xl sm:text-5xl font-extrabold text-slate-900">Rp 0</div>
                 <span class="text-sm text-slate-500">/ selamanya</span>
               </div>
-              <ul class="space-y-2 mb-9">
-                <li class="flex items-center gap-2 text-sm text-slate-600"><i
-                    class="fas fa-check text-indigo-500 text-xs"></i> 13 halaman bawaan + halaman statis</li>
-                <li class="flex items-center gap-2 text-sm text-slate-600"><i
-                    class="fas fa-check text-indigo-500 text-xs"></i> 3 tema tampilan</li>
-                <li class="flex items-center gap-2 text-sm text-slate-600"><i
-                    class="fas fa-check text-indigo-500 text-xs"></i> Berita, agenda, galeri, guru, prestasi, ekskul
-                </li>
-                <li class="flex items-center gap-2 text-sm text-slate-600"><i
-                    class="fas fa-check text-indigo-500 text-xs"></i> Menu drag-and-drop 3 level</li>
-                <li class="flex items-center gap-2 text-sm text-slate-600"><i
-                    class="fas fa-check text-indigo-500 text-xs"></i> Tahapan SPMB dinamis</li>
-                <li class="flex items-center gap-2 text-sm text-slate-600"><i
-                    class="fas fa-check text-indigo-500 text-xs"></i> SEO, CSRF protection, cache</li>
-              </ul>
-              <div class="flex flex-wrap gap-3">
-                <a href="https://cms.sekolahku.web.id/" target="_blank" rel="noopener"
-                  class="inline-flex items-center justify-center gap-2 rounded-lg border border-slate-200 px-5 py-2.5 text-sm font-medium text-slate-700 transition hover:border-slate-300 hover:bg-slate-50">Demo</a>
+              <p class="text-sm text-slate-600 leading-relaxed mb-8">
+                Kode sumber lengkap CMS Sekolahku di bawah lisensi MIT. Tanpa biaya lisensi, dijalankan di server
+                sekolah sendiri, dan bebas dimodifikasi.
+              </p>
+              <div class="flex flex-wrap items-center gap-4">
                 <a href="https://drive.google.com/drive/folders/1pL2tXABhzJ4Y8hvWGZ6fwIonap2SfeM2" target="_blank"
                   rel="noopener"
-                  class="inline-flex items-center justify-center gap-2 rounded-lg bg-gradient-to-r from-indigo-600 to-violet-600 px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-indigo-500/15 transition hover:brightness-105">Download</a>
+                  class="inline-flex items-center justify-center gap-2 rounded-lg bg-gradient-to-r from-indigo-600 to-violet-600 px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-indigo-500/15 transition hover:brightness-105">Download Gratis</a>
+                <a href="#fitur"
+                  class="inline-flex items-center gap-1.5 text-sm font-medium text-slate-600 hover:text-indigo-600 transition">
+                  Lihat semua fitur <i class="fas fa-arrow-right text-xs"></i>
+                </a>
               </div>
             </div>
           </article>
@@ -886,30 +756,22 @@
                   class="inline-flex items-center rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-xs font-medium text-emerald-600">MIT
                   License</span>
               </div>
-              <div class="flex items-baseline gap-2 mb-8">
+              <div class="flex items-baseline gap-2 mb-4">
                 <div class="text-4xl sm:text-5xl font-extrabold text-slate-900">Rp 0</div>
                 <span class="text-sm text-slate-500">/ selamanya</span>
               </div>
-              <ul class="space-y-2 mb-9">
-                <li class="flex items-center gap-2 text-sm text-slate-600"><i
-                    class="fas fa-check text-emerald-500 text-xs"></i> 7 jenjang (SD hingga Aliyah)</li>
-                <li class="flex items-center gap-2 text-sm text-slate-600"><i
-                    class="fas fa-check text-emerald-500 text-xs"></i> Pendaftaran 10 langkah</li>
-                <li class="flex items-center gap-2 text-sm text-slate-600"><i
-                    class="fas fa-check text-emerald-500 text-xs"></i> Persyaratan hybrid</li>
-                <li class="flex items-center gap-2 text-sm text-slate-600"><i
-                    class="fas fa-check text-emerald-500 text-xs"></i> Keamanan 7 lapisan</li>
-                <li class="flex items-center gap-2 text-sm text-slate-600"><i
-                    class="fas fa-check text-emerald-500 text-xs"></i> Dashboard &amp; laporan real-time</li>
-                <li class="flex items-center gap-2 text-sm text-slate-600"><i
-                    class="fas fa-check text-emerald-500 text-xs"></i> Cetak formulir PDF</li>
-              </ul>
-              <div class="flex flex-wrap gap-3">
-                <a href="https://spmb.sekolahku.web.id/" target="_blank" rel="noopener"
-                  class="inline-flex items-center justify-center gap-2 rounded-lg border border-slate-200 px-5 py-2.5 text-sm font-medium text-slate-700 transition hover:border-slate-300 hover:bg-slate-50">Demo</a>
+              <p class="text-sm text-slate-600 leading-relaxed mb-8">
+                Kode sumber lengkap SPMB Online di bawah lisensi MIT. Tanpa biaya lisensi, dijalankan di server
+                sekolah sendiri, dan bebas dimodifikasi.
+              </p>
+              <div class="flex flex-wrap items-center gap-4">
                 <a href="https://drive.google.com/drive/folders/1-0T6YZukDxZ-fSbBHOgHGD9CkTpJwF_J?usp=sharing"
                   target="_blank" rel="noopener"
-                  class="inline-flex items-center justify-center gap-2 rounded-lg bg-gradient-to-r from-emerald-600 to-teal-600 px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-emerald-500/15 transition hover:brightness-105">Download</a>
+                  class="inline-flex items-center justify-center gap-2 rounded-lg bg-gradient-to-r from-emerald-600 to-teal-600 px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-emerald-500/15 transition hover:brightness-105">Download Gratis</a>
+                <a href="#fitur"
+                  class="inline-flex items-center gap-1.5 text-sm font-medium text-slate-600 hover:text-emerald-600 transition">
+                  Lihat semua fitur <i class="fas fa-arrow-right text-xs"></i>
+                </a>
               </div>
             </div>
           </article>
@@ -963,7 +825,7 @@
           </article>
         </div>
         <div
-          class="mt-10 rounded-2xl border border-slate-200/80 bg-white p-6 sm:p-7 shadow-[0_40px_80px_-60px_rgba(15,23,42,0.9)] max-w-3xl">
+          class="mt-10 rounded-2xl border border-slate-200/80 bg-white p-6 sm:p-7 shadow-[0_40px_80px_-60px_rgba(15,23,42,0.9)]">
           <div class="flex flex-col sm:flex-row sm:items-center gap-4">
             <div class="w-11 h-11 rounded-xl bg-emerald-50 flex items-center justify-center shrink-0">
               <i class="fab fa-whatsapp text-emerald-600 text-lg"></i>
@@ -1248,7 +1110,7 @@
           <ul class="space-y-2 text-sm">
             <li><a href="#fitur" class="hover:text-white transition">Multi-Jenjang 7</a></li>
             <li><a href="#fitur" class="hover:text-white transition">Persyaratan Hybrid</a></li>
-            <li><a href="#kepercayaan" class="hover:text-white transition">Keamanan Berlapis</a></li>
+            <li><a href="#fitur" class="hover:text-white transition">Keamanan Berlapis</a></li>
             <li><a href="#fitur" class="hover:text-white transition">Cetak Formulir PDF</a></li>
           </ul>
         </div>
